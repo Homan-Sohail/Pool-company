@@ -1,0 +1,244 @@
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  justify-content: center;
+  align-items: center;
+  overflow-x: hidden;
+}
+
+.main {
+  border-bottom: 2px solid #e6e9ea;
+  padding: 10px;
+}
+
+ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.heading {
+  margin-right: 200px;
+  margin-left: 98px;
+  width: 180px;
+  height: 80px;
+  justify-content: center;
+}
+a {
+  text-decoration: none;
+  color: black;
+  display: flex;
+  margin-top: 30px;
+  margin-left: 0;
+  font-size: 17px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.grid ul li a:hover,
+.grid ul li a.active {
+  color: aqua;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container-2 {
+  width: 300px;
+  height: 197px;
+  margin-top: -180px;
+  margin-right: 20px;
+  margin-left: 20px;
+}
+.container-2 ul {
+  display: flex;
+  flex-direction: column;
+  font-size: 17px;
+  list-style-type: circle;
+  gap: 1px;
+}
+
+.container-1 img {
+  width: 300px;
+  height: 197px;
+}
+
+.container-1 ul {
+  display: flex;
+  flex-direction: column;
+  gap: 1.8px;
+  list-style-type: circle;
+}
+
+.container-1 h1 {
+  font-size: 26px;
+  margin-bottom: 18px;
+  margin-top: 56px;
+  margin-top: 50px;
+}
+
+.container-3 {
+  font-size: 13px;
+  width: 260px;
+}
+.container-3 h1 {
+  font-size: 28px;
+  margin-top: 56px;
+  margin-bottom: 18px;
+}
+
+.container-2 a {
+  font-size: 17px;
+  width: 254px;
+  height: 43px;
+  color: #092331;
+  margin-top: 2px;
+}
+
+.container-2 p {
+  font-size: 13px;
+  margin-bottom: 65px;
+  font-weight: 300;
+}
+
+.container-1 a {
+  color: #40d6f6;
+  font-size: 13px;
+}
+
+.container-1 a:hover {
+  color: #092331;
+}
+
+.container-1 li:hover::marker {
+  color: #40d6f6;
+}
+
+.container-1 li::marker {
+  font-size: 25px;
+}
+
+.big-a a {
+  font-size: 13px;
+  color: #40d6f6;
+}
+
+.big-a a:hover {
+  color: #092331;
+}
+
+.big-a li:hover::marker {
+  color: #40d6f6;
+}
+
+.big-a li::marker {
+  font-size: 24px;
+}
+
+.grid-4 a{
+  font-weight: 200;
+  color: #092331;
+}
+
+
+
+.container-3 a {
+  font-size: 13px;
+}
+
+.grid-9 {
+  display: flex;
+}
+
+.grid-9 a {
+  color: #40d6f6;
+  font-weight: 400;
+}
+
+.grid-9 a:hover {
+  color: #092331;
+  font-weight: 400;
+}
+
+.grid-9 p {
+  font-weight: 300;
+}
+
+.container-3 img {
+  width: 60px;
+  height: 60px;
+  padding-right: 10px;
+}
+
+.grid-8 {
+  margin-top: -30px;
+}
+
+.container-3 h1 {
+  margin-top: 35px;
+}
+
+.grid-7 {
+  width: 620px;
+  display: flex;
+  flex-direction: column;
+  margin-left: 180px;
+  margin-bottom: 20px;
+}
+
+.grid-7 h1 {
+  font-size: 28px;
+}
+
+.grid-7 h3 {
+  font-size: 13px;
+  margin-top: -10px;
+}
+
+.grid-7 a {
+  font-size: 17px;
+  font-weight: 200;
+}
+
+.grid-7 a:hover {
+  color: #40d6f6;
+}
+
+.grid-4 a:hover {
+  color: #40d6f6;
+}
+
+.container-3 a:hover {
+  color: #40d6f6;
+}
+
+.grid-7 p {
+  color: #092331;
+  font-weight: 100;
+}
+.great a {
+  font-size: 13px;
+  font-weight: 300;
+  color: #092331;
+  margin-top: -15px;
+  margin-left: 140px;
+}
+
+.great {
+  font-size: 13px;
+  font-weight: 300;
+  color: #092331;
+  background-color: #e6e9ea;
+  justify-content: center;
+  width: 1500px;
+  margin-left: -8px;
+  height: 65px;
+}
+
+.great div {
+  margin-left: 200px;
+  padding: 20px;
+}
